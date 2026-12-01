@@ -2,13 +2,13 @@
 
 import Image from "next/image";
 import { useInView } from "react-intersection-observer";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactElement } from "react";
 
 import { fetchAnime } from "../app/action";
 import AnimeCard from "./AnimeCard";
 
 let page = 2;
-export type AnimeCard = JSX.Element;
+export type AnimeCard = ReactElement;
 function LoadMore() {
   const { ref, inView } = useInView();
 
